@@ -14,7 +14,6 @@ const Home = () => {
 		} catch (error) {
 			console.log(error)
 		}
-        getData()
 	}
     
 	async function postTask(event) {
